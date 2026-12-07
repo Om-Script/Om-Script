@@ -58,6 +58,10 @@ function initTabs() {
       }
     });
   });
+
+  if (window.location.hash === "#translator-panel") {
+    document.getElementById("tab-translator-btn")?.click();
+  }
 }
 
 // =========================================================================
