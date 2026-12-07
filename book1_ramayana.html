@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book 1: Sanskrit by Architecture // Decoding the Rāmāyaṇa: A Generative, Functional Blueprint for the Human Mind</title>
+<meta name="description" content="Official Companion Page for Book 1: Sanskrit by Architecture — Decoding the Rāmāyaṇa: A Generative, Functional Blueprint for the Human Mind by Timothy A. George (234 Pages, 7x10 KDP).">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0e17'/><text x='50%' y='68%' font-size='56' text-anchor='middle' fill='%23f59e0b' font-family='sans-serif' font-weight='bold'>ॐ</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book 1: Sanskrit by Architecture // Decoding the Rāmāyaṇa">
+<meta property="og:description" content="Decoding Classical Sanskrit through Pāṇinian modular architecture, Scala 3 & Python computational models, and word-by-word Rāmāyaṇa combat parsing. 234 Pages • 7x10 Amazon KDP.">
+<meta property="og:image" content="book1_front_cover_web.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #07090e;
+  --surface: #0e131d;
+  --surface-alt: #141b29;
+  --surface-hover: #1b2437;
+  --border: #1f293d;
+  --border-focus: #3b4d70;
+
+  --gold: #f59e0b;
+  --gold-glow: rgba(245, 158, 11, 0.25);
+  --cyan: #67d4e4;
+  --emerald: #6be09b;
+
+  --text: #e8ecf4;
+  --text-muted: #8a96ae;
+  --text-dim: #5c687e;
+
+  --font-main: 'Inter', -apple-system, sans-serif;
+  --font-heading: 'Cinzel', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-skt: 'Noto Sans Devanagari', 'Nirmala UI', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-main);
+  line-height: 1.6;
+  padding-bottom: 80px;
+}
+
+/* GLOBAL TRILOGY NAVIGATION BAR */
+.trilogy-ribbon {
+  background: #040609;
+  border-bottom: 1px solid var(--border);
+  padding: 10px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+}
+.trilogy-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.trilogy-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  color: var(--gold);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+.trilogy-symbol {
+  width: 28px;
+  height: 28px;
+  background: var(--surface-alt);
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  color: var(--gold);
+}
+.trilogy-books {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.trilogy-tab {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.trilogy-tab span.book-sub {
+  font-size: 0.68rem;
+  font-weight: 400;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.trilogy-tab:hover {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+.trilogy-tab.active {
+  background: var(--surface-alt);
+  border-color: var(--gold);
+  color: var(--gold);
+  box-shadow: 0 0 12px var(--gold-glow);
+}
+.trilogy-tab.active span.book-sub {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, rgba(14, 19, 29, 0.96) 0%, rgba(28, 22, 12, 0.72) 100%);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 32px;
+  margin-bottom: 28px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 32px;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+@media (max-width: 900px) {
+  .hero-banner { grid-template-columns: 1fr; }
+}
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: rgba(245, 158, 11, 0.12);
+  color: var(--gold);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  margin-bottom: 12px;
+}
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+.hero-title em {
+  font-style: normal;
+  color: var(--gold);
+}
+.hero-subtitle {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  max-width: 820px;
+  margin-bottom: 16px;
+}
+.hero-badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.spec-chip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text);
+}
+.hero-cover-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.book-cover-img {
+  width: 115px;
+  height: 164px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--gold);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.book-cover-img:hover { transform: scale(1.04); }
+
+.cta-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 215px;
+}
+.btn {
+  background: var(--surface-alt);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+.btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.btn-primary {
+  background: var(--gold);
+  color: #07090e;
+  border-color: var(--gold);
+}
+.btn-primary:hover {
+  background: #fbbf24;
+  color: #07090e;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+@media (max-width: 860px) {
+  .grid-2 { grid-template-columns: 1fr; }
+}
+
+.content-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 24px;
+}
+.content-card h2 {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.content-card p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  margin-bottom: 14px;
+}
+
+.module-box {
+  background: #040609;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+}
+.module-box h3 {
+  font-size: 1rem;
+  color: var(--cyan);
+  margin-bottom: 6px;
+}
+.module-box p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+.wrap-preview {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.toc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+.toc-table th {
+  text-align: left;
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  border-bottom: 1px solid var(--border);
+}
+.toc-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(31, 41, 61, 0.65);
+  color: var(--text);
+}
+.toc-table td.pg {
+  font-family: var(--font-mono);
+  color: var(--gold);
+  text-align: right;
+  width: 72px;
+}
+
+.skt-pill {
+  font-family: var(--font-skt);
+  color: var(--gold);
+  font-size: 1.05rem;
+}
+</style>
+</head>
+<body>
+
+<nav class="trilogy-ribbon">
+  <div class="trilogy-inner">
+    <div class="trilogy-brand">
+      <div class="trilogy-symbol">ॐ</div>
+      <span>SANSKRIT BY ARCHITECTURE &bull; TRILOGY</span>
+    </div>
+    <div class="trilogy-books">
+      <a href="book1_ramayana.html" class="trilogy-tab active">
+        <span>BOOK 1: DECODING THE RĀMĀYAṆA</span>
+        <span class="book-sub">Classical Sanskrit</span>
+      </a>
+      <a href="index.html" class="trilogy-tab">
+        <span>ॐ-SYNTH STUDIO</span>
+        <span class="book-sub">Audio &amp; Book 2 Companion</span>
+      </a>
+      <a href="book2_omscript.html" class="trilogy-tab">
+        <span>BOOK 2: ॐ-SCRIPT</span>
+        <span class="book-sub">Sanskrit Reborn</span>
+      </a>
+      <a href="book3_unleashed.html" class="trilogy-tab">
+        <span>BOOK 3: THE SOVEREIGN STACK</span>
+        <span class="book-sub">3 Bootcamps &amp; Rosetta</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+  <header class="hero-banner">
+    <div>
+      <div class="hero-tag">📖 BOOK 1 COMPANION &bull; FOUNDATIONS</div>
+      <h1 class="hero-title">Sanskrit by Architecture: <em>Decoding the Rāmāyaṇa</em></h1>
+      <p class="hero-subtitle">
+        A Generative, Functional Blueprint for the Human Mind by <strong>Timothy A. George</strong>. Reconstructs Pāṇini's <em>Aṣṭādhyāyī</em> into four software-style modules leading straight to word-by-word parsing of Vālmīki's <em>Rāmāyaṇa</em>—with optional Scala 3 compiler proofs and a Standard Library lexicon.
+      </p>
+      <div class="hero-badges">
+        <span class="spec-chip">Trim: 7.0" &times; 10.0" KDP</span>
+        <span class="spec-chip">234 Pages &bull; Spine 0.5270"</span>
+        <span class="spec-chip">14.776944" &times; 10.25" Spread</span>
+        <span class="spec-chip">Paperback ISBN 9798149188048</span>
+        <span class="spec-chip">Unpublished Proof Draft &bull; Preview Approved</span>
+        <span class="spec-chip">13 Chapters + API Lexicon + Scala 3</span>
+      </div>
+    </div>
+    <div class="hero-cover-wrap">
+      <img src="book1_front_cover_web.jpg" alt="Book 1: Decoding the Rāmāyaṇa Front Cover" class="book-cover-img" onclick="window.open('book1_full_wrap_web.jpg')" title="Click to view full 14.776944 × 10.25 cover wrap">
+      <div class="cta-col">
+        <a href="https://github.com/Om-Script/sanskrit-by-architecture" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span>📦</span> Code Repository (GitHub)
+        </a>
+        <a href="https://om-script.github.io/sanskrit-by-architecture/" target="_blank" rel="noopener noreferrer" class="btn">
+          <span>🌐</span> Book 1 Errata Desk
+        </a>
+        <a href="index.html" class="btn">
+          <span>🎙️</span> Launch ॐ-SYNTH Audio
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="content-card">
+    <h2>The Four Architectural Modules</h2>
+    <p>Instead of memorizing declension grids before reading real verse, Book 1 introduces Classical Sanskrit from the metal up in four connected modules across 13 chapters:</p>
+    <div class="grid-2" style="margin-bottom:0;">
+      <div class="module-box">
+        <h3>Module 1: Core Primitives (Ch. 1 &amp; Ch. 6)</h3>
+        <p>Pāṇinian mouth-station phonetics (<em>kaṇṭhya</em> through <em>oṣṭhya</em>) introduced cleanly before unlocking full Devanāgarī conjunct mechanics at Chapter 6 (the Script Gate).</p>
+      </div>
+      <div class="module-box">
+        <h3>Module 2: Object Instantiation (Ch. 2, 3, 5, 8–10)</h3>
+        <p>The Base + Argument paradigm covering nominal stems, finite verbs, <em>samāsa</em> compounds, consonant/feminine stems, <em>-ta</em> past participles, and infinitives.</p>
+      </div>
+      <div class="module-box">
+        <h3>Module 3: Collision Protocols (Ch. 4)</h3>
+        <p>Decodes vocalic and consonantal <em>Sandhi</em> boundaries (including <em>n + ś → ñ ś / ñ ch</em> under Pāṇini 8.4.40 / 8.4.63) as biomechanical boundary resolution rather than rote tables.</p>
+      </div>
+      <div class="module-box">
+        <h3>Module 4: Network Routing &amp; Capstones (Ch. 2, 7, 11–13)</h3>
+        <p><em>Kāraka</em> role routing and relative-correlative <em>Yat–Tat</em> loops culminating in line-by-line parses of Kumbhakarṇa (<em>Yuddha Kāṇḍa</em> Sarga 67 / BORI 55), Rāvaṇa (Sarga 108 / BORI 97), and <em>Bhagavad Gītā</em> syntheses (<span class="skt-pill">श्रेयश्च प्रेयश्च</span>).</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid-2">
+    <section class="content-card" style="margin-bottom:0;">
+      <h2>234-Page Chapter &amp; Appendix Index</h2>
+      <p>Verified against the compiled 234-page 7&Prime; &times; 10&Prime; XeLaTeX build (<code>0</code> missing characters, <code>0</code> LaTeX errors):</p>
+      <table class="toc-table">
+        <thead>
+          <tr><th>Division</th><th>Title</th><th style="text-align:right;">Page</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Intro</td><td>The Architecture of Thought</td><td class="pg">6</td></tr>
+          <tr><td>Ch. 1</td><td>The Architecture of a Word</td><td class="pg">9</td></tr>
+          <tr><td>Ch. 2</td><td>The Nominal System and Kāraka Roles</td><td class="pg">29</td></tr>
+          <tr><td>Ch. 3</td><td>The Kinetic State Machine (Verbs &amp; Roots)</td><td class="pg">41</td></tr>
+          <tr><td>Ch. 4</td><td>The Collision Boundary (Sandhi Engine)</td><td class="pg">56</td></tr>
+          <tr><td>Ch. 5</td><td>Modular Word Building &amp; Compounds</td><td class="pg">83</td></tr>
+          <tr><td>Ch. 6</td><td>The Script Gate — Complete Devanāgarī</td><td class="pg">95</td></tr>
+          <tr><td>Ch. 7</td><td>The Relative-Correlative Engine</td><td class="pg">106</td></tr>
+          <tr><td>Ch. 8</td><td>The Queen and the King — Non-Male &amp; Consonant Stems</td><td class="pg">120</td></tr>
+          <tr><td>Ch. 9</td><td>The Past Participle in <em>-ta</em></td><td class="pg">129</td></tr>
+          <tr><td>Ch. 10</td><td>The Infinitive of Purpose</td><td class="pg">139</td></tr>
+          <tr><td>Ch. 11</td><td>Grand Capstone I — Dismemberment of Kumbhakarṇa</td><td class="pg">147</td></tr>
+          <tr><td>Ch. 12</td><td>Grand Capstone II — The Final Arrow to Rāvaṇa</td><td class="pg">170</td></tr>
+          <tr><td>Ch. 13</td><td>The Autonomous Scholar — Rāmāyaṇa to Gītā</td><td class="pg">185</td></tr>
+          <tr><td>Ref / App</td><td>API Dictionary, Computational Engine &amp; Lexicon Engine</td><td class="pg">199–231</td></tr>
+          <tr><td>Back</td><td>Afterword &amp; About the Author</td><td class="pg">232–234</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="content-card" style="margin-bottom:0;">
+      <h2>Illustrated Cover Wrap &amp; Print Specs</h2>
+      <p>Full 14.776944&Prime; &times; 10.25&Prime; KDP wrap rendered from the updated navy-bleed illustrated print PDF (234 pages, white paper, 0.5270&Prime; spine):</p>
+      <a href="book1_full_wrap_web.jpg" target="_blank" title="Open Book 1 cover wrap preview">
+        <img src="book1_full_wrap_web.jpg" alt="Book 1 Full Cover Wrap Spread" class="wrap-preview">
+      </a>
+      <p style="margin-top:16px;">
+        <strong>Editorial Verification Notes:</strong> <em>Bāla Kāṇḍa</em> (1.1, 1.2, 1.3, 1.8) verified against DCS CoNLL-U; <em>Bhagavad Gītā</em> citations (2.13, 2.20, 2.47) checked against BORI Critical Edition; Vulgate vs. BORI <em>Yuddha Kāṇḍa</em> Sarga cross-references (67/55 &amp; 108/97) and Monier-Williams etymologies reconciled across all 19 source sections.
+      </p>
+    </section>
+  </div>
+
+</div>
+
+<footer style="margin-top:48px; padding:32px 20px; border-top:1px solid var(--border); text-align:center; font-size:0.85rem; color:var(--text-muted); background:var(--surface);">
+  <div style="max-width:900px; margin:0 auto; line-height:1.7;">
+    <p style="color:var(--gold); font-family:var(--font-heading); font-weight:700; font-size:1rem; letter-spacing:0.06em; margin-bottom:6px;">
+      SANSKRIT BY ARCHITECTURE: DECODING THE RĀMĀYAṆA &bull; BOOK 1 COMPANION
+    </p>
+    <p style="margin-bottom:4px;">
+      Copyright &copy; 2026 <strong>Timothy A. George</strong>. All rights reserved. First Edition Proof Draft.
+    </p>
+    <p style="font-size:0.75rem; color:var(--text-dim);">
+      Follow the Book 1 errata registry and reader discussions at <a href="https://github.com/Om-Script/sanskrit-by-architecture" target="_blank" rel="noopener noreferrer" style="color:var(--gold);">github.com/Om-Script/sanskrit-by-architecture</a>.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

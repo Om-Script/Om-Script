@@ -1,0 +1,133 @@
+<!--
+  Copyright (c) 2026 Timothy A. George. All Rights Reserved.
+  Work: ॐ-Script, Varṇagul 3.1, Praṇava Script & ॐ-SYNTH Companion Suite
+  Series: Sanskrit by Architecture (Book 1, Book 2, Book 3)
+  License: Non-commercial personal, educational, and research study only (see LICENSE). Mandatory attribution required.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Timothy A. George">
+  <meta name="copyright" content="Copyright © 2026 Timothy A. George. All Rights Reserved.">
+<title>ॐ-Script: The Sovereign Stack | Praṇava &amp; Varṇagul 3.1 Engine</title>
+<style>
+  :root {
+    --bg: #05070a; --panel: #0d111a; --border: #1e2638;
+    --gold: #e6c17a; --gold-dim: rgba(230, 193, 122, 0.15);
+    --cyan: #67d4e4; --rose: #e87a90; --text: #e8ecf4; --muted: #6b7a99; --green: #6be09b;
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; margin: 0; padding: 24px; line-height: 1.5; }
+  .container { max-width: 1400px; margin: 0 auto; }
+  
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+  .title-group h1 { margin: 0; font-size: 1.8rem; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+  .title-group p { margin: 4px 0 0 0; color: var(--muted); font-size: 0.95rem; }
+  
+  .presets { display: flex; gap: 8px; margin-bottom: 12px; align-items: center; flex-wrap: wrap; }
+  button.preset-btn { background: var(--panel); color: var(--text); border: 1px solid var(--border); padding: 6px 12px; border-radius: 6px; font-size: 0.82rem; cursor: pointer; transition: 0.15s; }
+  button.preset-btn:hover { border-color: var(--gold); color: var(--gold); }
+
+  .input-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 24px; }
+  .input-header { font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; }
+  textarea#iastInput { width: 100%; height: 68px; background: #030407; border: 1px solid var(--border); color: #fff; padding: 12px 14px; font-size: 1.2rem; border-radius: 6px; font-family: monospace; outline: none; resize: vertical; }
+  textarea#iastInput:focus { border-color: var(--gold); }
+
+  .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; margin-bottom: 24px; }
+  .panel-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+  .panel-title { font-size: 0.95rem; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.06em; }
+  
+  .pranava-stage { background: #030407; border: 1px solid var(--border); border-radius: 8px; padding: 24px; font-size: 2.2rem; color: var(--green); text-align: center; font-family: "Segoe UI Symbol", "Apple Symbols", monospace; letter-spacing: 3px; word-spacing: 12px; }
+  .varnagul-stage { background: #030407; border: 1px solid var(--border); border-radius: 8px; padding: 24px; font-size: 2.5rem; text-align: center; word-spacing: 8px; }
+  
+  .v-root { color: var(--gold); font-weight: 600; }
+  .v-func-word, .v-tag { font-size: 75%; color: var(--cyan); }
+  .v-breath { font-size: 75%; color: var(--rose); margin: 0 6px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="title-group">
+      <h1>ॐ-Script | Architecture Engine</h1>
+      <p>Praṇava Physical Vectors • Varṇagul Digital Blocks</p>
+    </div>
+  </header>
+
+  <div class="presets">
+    <button class="preset-btn" onclick="setPreset('ATHA śūra·ḥ jagat·ṃ OM rakṣ·a·ti SVĀHĀ ||')">1. The Hero Protects</button>
+    <button class="preset-btn" onclick="setPreset('ATHA dhṛtarāṣṭra·ḥ hūṃ OM vac·a·tava·ti ||')">2. Gītā 1.1</button>
+    <button class="preset-btn" onclick="setPreset('ATHA aham gaṇaka·ṃ OM kṛ·a·mi SVĀHĀ ||')">3. Logic Statement</button>
+  </div>
+
+  <div class="input-card">
+    <div class="input-header">Canonical 1D Input (Machine Code)</div>
+    <textarea id="iastInput" spellcheck="false">ATHA śūra·ḥ jagat·ṃ OM rakṣ·a·ti SVĀHĀ ||</textarea>
+  </div>
+
+  <div class="panel">
+    <div class="panel-header">
+      <span class="panel-title">Layer 1: Praṇava 1D Vectors (Lossless Physics)</span>
+      <span style="font-size:0.8rem; color:var(--muted);">Explicit Airflow (→ ↑) • Logic Tags (. : .: :: °)</span>
+    </div>
+    <div class="pranava-stage" id="pranavaOutput"></div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-header">
+      <span class="panel-title">Layer 2: Varṇagul 3.1 (Human UI Mode)</span>
+      <span style="font-size:0.8rem; color:var(--muted);">Immutable Root • Unicode Native</span>
+    </div>
+    <div class="varnagul-stage" id="varnagulOutput"></div>
+  </div>
+</div>
+
+
+<footer style="margin-top:40px; padding:20px 16px; border-top:1px solid var(--border, #242c40); text-align:center; font-size:0.8rem; color:var(--text-muted, #8b95ab); line-height:1.6;">
+  <div style="color:var(--gold, #e6c17a); font-weight:600; letter-spacing:0.04em; margin-bottom:4px;">ॐ-Script &bull; Varṇagul 3.1 &bull; Praṇava Script — Official Companion Studio</div>
+  <div>Copyright &copy; 2026 <strong>Timothy A. George</strong>. All Rights Reserved.</div>
+  <div>Non-commercial educational and research use only (see <code>LICENSE</code>). Mandatory author attribution required.</div>
+</footer>
+
+<script src="companion-config.js?v=pages-1"></script>
+<script>
+let revision = 0;
+let timer;
+const input = document.getElementById("iastInput");
+const output = document.getElementById("varnagulOutput");
+
+async function compileAll() {
+  clearTimeout(timer);
+  const requested = ++revision;
+  try {
+    const reply = await fetch(window.companionApiUrl("/api/trinity"), {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text: input.value })
+    });
+    const result = await reply.json();
+    if (requested !== revision) return;
+    if (!reply.ok) throw new Error(result.error);
+    document.getElementById("pranavaOutput").textContent = result.pranava;
+    output.innerHTML = result.varnagul;
+  } catch (error) {
+    if (requested !== revision) return;
+    document.getElementById("pranavaOutput").textContent = "";
+    output.textContent = error.message;
+  }
+}
+function setPreset(text) { input.value = text; compileAll(); }
+input.addEventListener("input", () => {
+  revision++;
+  clearTimeout(timer);
+  timer = setTimeout(compileAll, 350);
+});
+compileAll();
+
+</script>
+</body>
+</html>
+
